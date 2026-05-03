@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background: #f5f5f7;
+  color: #1d1d1f;
+}
+
+body {
+  line-height: 1.45;
+}
+
+.why-apple-page {
+  min-height: 100vh;
+  padding: 48px 24px 64px;
+}
+
+.page-shell {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.hero-section {
+  margin-bottom: 44px;
+}
+
+.hero-section h1 {
+  font-size: clamp(3rem, 4.4vw, 4.8rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  max-width: 780px;
+}
+
+.card-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.feature-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;
+  background: #fff;
+  border-radius: 34px;
+  padding: 32px;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.08);
+  overflow: hidden;
+  animation: fadeInUp 0.7s ease both;
+}
+
+.feature-card .eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6e6e73;
+}
+
+.feature-card h2 {
+  margin: 0;
+  font-size: 1.7rem;
+  line-height: 1.06;
+  font-weight: 700;
+  max-width: 12ch;
+}
+
+.feature-card p {
+  margin: 24px 0 0;
+  font-size: 1rem;
+  color: #424245;
+  max-width: 38rem;
+}
+
+.card-media {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-media img {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+.card-card-art {
+  min-height: 240px;
+  align-items: center;
+  justify-content: center;
+}
+
+.payment-card {
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 16 / 9;
+  border-radius: 26px;
+  background: linear-gradient(135deg, #353740 0%, #121416 100%);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.13);
+  position: relative;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-chip {
+  width: 52px;
+  height: 36px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #8188ff, #0b64ff);
+}
+
+.card-number {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  color: #f4f4f6;
+  letter-spacing: 0.18em;
+  font-size: 1.15rem;
+}
+
+.card-icons {
+  min-height: 240px;
+}
+
+.icons-grid {
+  width: 100%;
+  height: auto;
+}
+
+.card-action {
+  position: absolute;
+  right: 26px;
+  bottom: 26px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #1d1d1f;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  box-shadow: 0 16px 32px rgba(0,0,0,0.15);
+}
+
+.card-action::before {
+  content: "+";
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 62px rgba(0,0,0,0.12);
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1080px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    min-height: auto;
+  }
+}
